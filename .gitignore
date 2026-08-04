@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded / generated data and artifacts (fetched or produced by the notebook, not source)
+realblur_data/
+RealBlur_J_train_list.txt
+RealBlur_J_test_list.txt
+ESPCN_x2.pb
+*.pth
+comparison_figures/
+comparison_figures.zip
+
+# OS
+.DS_Store
+Thumbs.db
